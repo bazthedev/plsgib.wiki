@@ -5,7 +5,7 @@ Type: string/text \
 Required to run macro: yes \
 Purpose: Your webhook link for sending notifications to.
 
-## __version__
+## \_\_version\_\_
 Type: string/text \
 Required to run macro: no \
 Purpose: The current version of the macro.
